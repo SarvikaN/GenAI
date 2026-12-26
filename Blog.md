@@ -3,7 +3,7 @@
 From December 21 to 24, 2026, I attended a four-day Value-Added Course on Generative AI and Agentic AI at VCET, Thindal. The course was conducted in collaboration with IGrade AI, Erode.
 
 It was a hands-on learning experience where we explored AI concepts and built workflows using n8n. Here’s what I learned over the four days.
-![Value Added Course group photo](images/Group_photo_VAC.jpg)
+![Group photo from the Value-Added Course](images/Group__photo_VAC.jpeg)
 
 ## Day 1: Generative AI, Agentic AI and RAG
 
